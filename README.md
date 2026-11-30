@@ -1,7 +1,7 @@
 # SS & MS FABRICATION Website
 
 Website for SS & MS FABRICATION, a steel fabrication business in BEML Layout, Bagalur, Bengaluru (since 2010).
-It is the landing site for the business's Google Ads campaigns.
+It is the landing site for the business's Google Ads campaigns..
 
 - **Live site:** https://ssms-fabricatiion-works.netlify.app/
 - **Hosting:** Netlify. Every push to `main` is deployed automatically. There is no build step.
