@@ -80,7 +80,7 @@ See [IMAGE_GUIDE.md](IMAGE_GUIDE.md).
 The form uses Netlify Forms. Submissions appear in the Netlify dashboard under **Forms → contact**.
 
 - Turn on email notifications in Netlify (**Forms → Notifications**) so every enquiry reaches you quickly.
-- Fields: name and phone (required), service (required), area, email and details (optional).
+- Fields: name, phone, service, area, email and details (all required).
 - Spam protection: a hidden "honeypot" field that bots fill in and people don't.
 - The form must keep the same name (`contact`) and the same fields on every page, or Netlify will reject submissions.
 - After sending, visitors see `success.html`.
