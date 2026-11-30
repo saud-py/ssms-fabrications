@@ -79,8 +79,9 @@ See [IMAGE_GUIDE.md](IMAGE_GUIDE.md).
 
 The form uses Netlify Forms. Submissions appear in the Netlify dashboard under **Forms → contact**.
 
-- Turn on email notifications in Netlify (**Forms → Notifications**) so every enquiry reaches you quickly.
 - Fields: name, phone, service, area, email and details (all required).
+- A hidden `page` field records which page the enquiry came from (e.g. "Gates & Grills"), so each submission and email shows the landing page. Each page sets its own value; the field name must stay `page` on all 6 pages.
+- Email alerts: turn on in Netlify under **Forms → Form notifications → Add notification → Email notification** (event: New form submission, form: contact).
 - Spam protection: a hidden "honeypot" field that bots fill in and people don't.
 - The form must keep the same name (`contact`) and the same fields on every page, or Netlify will reject submissions.
 - After sending, visitors see `success.html`.
