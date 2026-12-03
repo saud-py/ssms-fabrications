@@ -47,3 +47,8 @@
   from = "/thank-you"
   to = "/success.html"
   status = 200
+# Dedicated contact page at a clean URL (for tracking and conversions)
+[[redirects]]
+  from = "/contact-us"
+  to = "/contact-us.html"
+  status = 200

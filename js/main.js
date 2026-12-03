@@ -111,8 +111,8 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // Form submission handling
-    const contactForm = document.querySelector('form[name="contact"]');
-    if (contactForm) {
+    // Covers both the home page form ("contact") and the /contact-us page form ("contact-us")
+    document.querySelectorAll('form[name="contact"], form[name="contact-us"]').forEach(function(contactForm) {
         contactForm.addEventListener('submit', function(e) {
             // Lets success.html know this visit came from a real form submission,
             // so the Google Ads conversion is counted once and only for genuine leads.
@@ -123,7 +123,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 submitButton.disabled = true;
             }
         });
-    }
+    });
 
     // Keep the footer year current
     const yearEl = document.getElementById('year');
