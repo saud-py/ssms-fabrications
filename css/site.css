@@ -593,3 +593,19 @@ a.service-card .more { display: inline-block; margin-top: 0.75rem; color: #2563e
 @media (min-width: 1024px) {
     .nav-phone { margin-left: 1.25rem; margin-right: 0; }
 }
+
+/* Contact Us page hero */
+.contact-hero { min-height: 46vh; padding: 4rem 0 3.5rem; }
+.contact-hero .contact-eyebrow { display: inline-block; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #fbbf24; border: 1px solid rgba(251,191,36,0.55); background: rgba(251,191,36,0.1); border-radius: 999px; padding: 0.4rem 1rem; margin-bottom: 1.25rem; }
+.contact-hero h1 { font-size: 3.75rem; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase; max-width: 52rem; margin: 0 auto 0.75rem; text-shadow: 0 4px 24px rgba(0,0,0,0.35); }
+.contact-hero .contact-accent { background: linear-gradient(90deg, #fbbf24, #f59e0b 60%, #fb923c); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.contact-hero .contact-tagline { font-size: 1.35rem; color: #ffffff; opacity: 0.95; margin: 0 auto 1.25rem; }
+.contact-hero .contact-rule { display: block; width: 72px; height: 4px; border-radius: 2px; margin: 0 auto 1.5rem; background: linear-gradient(90deg, #f59e0b, #2563eb); }
+.contact-hero .contact-lead { font-size: 1.15rem; line-height: 1.6; color: #e5e7eb; max-width: 40rem; margin: 0 auto; }
+.contact-hero .contact-lead strong { color: #ffffff; }
+@media (min-width: 768px) {
+    .contact-hero h1 { font-size: 6rem; }
+    .contact-hero .contact-tagline { font-size: 1.75rem; }
+    .contact-hero .contact-lead { font-size: 1.3rem; }
+}
+body.no-mobile-cta { padding-bottom: 0; }
